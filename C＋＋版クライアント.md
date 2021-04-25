@@ -1,4 +1,4 @@
-ソース
+ソース  
 https://github.com/codeforkosen/Kakomimasu/tree/master/client_cpp
 
 ## Visual Studioでのビルドの手順
