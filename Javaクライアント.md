@@ -1,1 +1,1 @@
-あああ
+https://github.com/codeforkosen/Kakomimasu/tree/master/client_java/kakomimasu
