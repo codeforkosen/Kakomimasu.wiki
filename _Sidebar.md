@@ -1,6 +1,12 @@
 * [[ルール]]
 * [[サーバ]]
   * [[プロトコル]]
+    * [[match API]]
+    * [[users API]]
+    * [[tournaments API]]
+    * [[game API]]
+    * [[data dictionary]]
+    * [[error]]
 * クライアント
   * [[Denoクライアント]]
   * [[C＋＋クライアント]]
