@@ -40,7 +40,7 @@ server_name practice.kakomimasu.website; # managed by Certbot
 # nohup deno run -A apiserver.ts &
 ```
 
-## systemdを使用した囲みマスサービス起動
+## systemd設定
 ```
 # cp vps/kakomimasu.service /etc/systemd/system/kakomimasu.service
 # systemctl daemon-reload
