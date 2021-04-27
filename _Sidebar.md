@@ -7,6 +7,7 @@
     * [[game API]]
     * [[data dictionary]]
     * [[Error response]]
+  * [[VPS]]
 * クライアント
   * [[Denoクライアント]]
   * [[C＋＋クライアント]]
