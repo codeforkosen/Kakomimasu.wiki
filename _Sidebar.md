@@ -8,7 +8,7 @@
     * [[data dictionary]]
     * [[Error response]]
   * [[VPS]]
-* クライアント
+* [[クライアント]]
   * [[Denoクライアント]]
   * [[C＋＋クライアント]]
   * [[サンプルAI]]
