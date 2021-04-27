@@ -1,5 +1,3 @@
-# 囲みマスC++クライアント
-
 ## Visual Studioでのビルドの手順
 * Visual Studio Community 2019をインストールします
   * https://visualstudio.microsoft.com/ja/vs/community/
