@@ -1,6 +1,3 @@
-# Kakomimasu client for deno
-囲みマスのDeno版クライアントです。
-
 ## 実行例
 ```console
 $ deno run -A client_a1.js 
