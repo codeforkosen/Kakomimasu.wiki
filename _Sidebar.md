@@ -6,7 +6,7 @@
     * [[tournaments API]]
     * [[game API]]
     * [[data dictionary]]
-    * [[error]]
+    * [[Error response]]
 * クライアント
   * [[Denoクライアント]]
   * [[C＋＋クライアント]]
