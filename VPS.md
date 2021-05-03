@@ -62,3 +62,20 @@ Restart=always
 [Install]
 WantedBy = multi-user.target
 ```
+
+```
+# サービス起動
+systemctl start kakomimasu
+# サービス停止
+systemctl stop kakomimasu
+# サービス再起動
+systemctl restart kakomimasu
+# サービス状態確認
+systemctl status kakomimasu
+# ログ閲覧（最初から）
+journalctl -u kakomimasu
+# ログ閲覧（最後から）
+journalctl -u kakomimasu -e
+# ログ閲覧（リアルタイム）
+journalctl -u kakomimasu -f
+```
