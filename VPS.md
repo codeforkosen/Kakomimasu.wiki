@@ -39,17 +39,7 @@ server_name practice.kakomimasu.website; # managed by Certbot
 	proxy_set_header Connection $connection_upgrade;
 }
 # nohup deno run -A apiserver.ts &
-```
-
-## systemd設定
-```
-# cp vps/kakomimasu.service /etc/systemd/system/kakomimasu.service
-# systemctl daemon-reload
-# systemctl start kakomimasu
-```
-
-kakomimasu.service
-```
+# vi /etc/systemd/system/kakomimasu.service
 [Unit]
 Description = Kakomimasu apiserver
 Documentation = https://github.com/codeforkosen/Kakomimasu
@@ -62,21 +52,21 @@ Restart=always
 
 [Install]
 WantedBy = multi-user.target
-```
+# systemctl daemon-reload
+# systemctl start kakomimasu
 
-```
-# サービス起動
-systemctl start kakomimasu
-# サービス停止
-systemctl stop kakomimasu
-# サービス再起動
-systemctl restart kakomimasu
-# サービス状態確認
-systemctl status kakomimasu
-# ログ閲覧（最初から）
-journalctl -u kakomimasu
-# ログ閲覧（最後から）
-journalctl -u kakomimasu -e
-# ログ閲覧（リアルタイム）
-journalctl -u kakomimasu -f
+サービス起動
+# systemctl start kakomimasu
+* サービス停止
+# systemctl stop kakomimasu
+* サービス再起動
+# systemctl restart kakomimasu
+* サービス状態確認
+# systemctl status kakomimasu
+* ログ閲覧（最初から）
+# journalctl -u kakomimasu
+* ログ閲覧（最後から）
+# journalctl -u kakomimasu -e
+* ログ閲覧（リアルタイム）
+# journalctl -u kakomimasu -f
 ```
