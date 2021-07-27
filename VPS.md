@@ -19,7 +19,7 @@ export PATH="$DENO_INSTALL/bin:$PATH"
 # firewall-cmd --add-service=http --permanent
 # firewall-cmd --add-service=https --permanent
 # firewall-cmd --reload
-# vi /etc/nginx.conf
+# vi /etc/nginx/nginx.conf
 upstream deno {
     server 127.0.0.1:8880;
 }
