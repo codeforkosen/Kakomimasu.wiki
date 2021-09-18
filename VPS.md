@@ -75,4 +75,19 @@ Next.js
 # sudo yum install nodejs
 # npm install
 # npm build
+
+vi /etc/systemd/system/kakomimasu-viewer.service
+
+[Unit]
+Description = Kakomimasu viewer
+Documentation = https://github.com/kakomimasu/viewer
+After = network.target
+
+[Service]
+WorkingDirectory=/root/viewer
+ExecStart = npm run start
+Restart=always
+
+[Install]
+WantedBy = multi-user.target
 ```
