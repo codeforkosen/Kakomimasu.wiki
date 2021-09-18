@@ -69,4 +69,10 @@ WantedBy = multi-user.target
 # journalctl -u kakomimasu -e
 * ログ閲覧（リアルタイム）
 # journalctl -u kakomimasu -f
+
+Next.js
+# curl -fsSL https://rpm.nodesource.com/setup_14.x | bash -
+# sudo yum install nodejs
+# npm install
+# npm build
 ```
