@@ -12,8 +12,8 @@ export PATH="$DENO_INSTALL/bin:$PATH"
 # dnf install certbot
 # dnf install python3-certbot-nginx
 # dnf install nginx
-# certbot certonly --cert-name kakomimasu.website practice.kakomimasu.website
-1を選択、practice.kakomimasu.websiteを入力
+# certbot certonly -d kakomimasu.website -d practice.kakomimasu.website -d viewer.kakomimasu.website
+1を選択
 # certbot --nginx
 # systemctl start nginx
 # firewall-cmd --add-service=http --permanent
